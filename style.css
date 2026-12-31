@@ -1340,3 +1340,30 @@ html::-webkit-scrollbar-track{
     transform:translateY(0); /* تصحيح القيمة ليعود القسم لمكانه الطبيعي تماماً دون قفز */
 }
 
+
+/* ===== SOC dashboard theme (2026 update) ===== */
+:root{--primary:#f2b134;--secondary:#f7c968;--dark:#0d1520;--dark2:#111b28;--card:#15202e;--text:#c3cfdd;--border:#26374a;--shadow:none}
+body{font-family:'IBM Plex Sans',sans-serif;background:var(--dark)}
+h1,h2,h3{font-family:'IBM Plex Sans Condensed',sans-serif}
+section{padding:80px 8%;background:transparent}
+.section-title{text-align:left;margin-bottom:32px}
+.section-title h2{font-size:36px}
+.navbar{border-radius:12px;background:rgba(21,32,46,.94)}
+.hero-text h1 span,.hero-text h2{color:var(--primary)}
+.btn{background:var(--primary);color:#0d1520;border-radius:8px;box-shadow:none}
+.btn.secondary{background:transparent;color:#e6edf5;border:1px solid var(--border)}
+.hero-tags span,.skill-tags span,.project-tech span{background:transparent;border:1px solid var(--border);border-radius:6px;color:var(--text)}
+.stat-card,.project-card,.skill-category,.experience-card,.certificate-card,.contact-card,.info-card,.timeline-content{background:var(--card);border:1px solid var(--border);border-radius:10px;box-shadow:none}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding-top:24px;padding-bottom:24px}
+.stat-card{text-align:left;border-top:3px solid var(--primary)}
+.projects-container{display:grid;grid-template-columns:3fr 2fr;gap:16px;max-width:none}
+.project-card{width:auto;max-width:none;margin:0;padding:28px}
+.project-card:first-child{grid-row:span 2;border-left:4px solid var(--primary)}
+.project-card:first-child h3{font-size:32px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--primary);outline-offset:3px}
+@media(max-width:900px){.stats{grid-template-columns:repeat(2,1fr)}.projects-container{grid-template-columns:1fr}.project-card:first-child{grid-row:auto}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.projects-container{grid-template-columns:1fr 1fr}
+.project-card:first-child{grid-column:1/-1;grid-row:auto}
+.project-shot{width:100%;height:auto;border-radius:6px;margin-bottom:18px}
+@media(max-width:900px){.projects-container{grid-template-columns:1fr}}
